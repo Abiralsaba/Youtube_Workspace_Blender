@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+._*
+
+# Local tools, Blender binary, TTS checkpoints & Python venv (reinstallable; see LanternLane/docs/TOOLS.md)
+LanternLane/.tools/
+LanternLane/.venv/
+LanternLane/.backup_original/
+
+# Raw rendered PNG frame sequences (multi-GB; regenerate via render_episode.py)
+LanternLane/output/*/frames_*/
+LanternLane/output/iftar_cart/_qa_frames/
+LanternLane/output/iftar_cart/_teaser_tmp/
+LanternLane/output/iftar_cart/storyboard_stills/
+
+# Large rendered master/review MP4s (Episode_BN_1080p.mp4 is 235 MB > GitHub 100 MB limit)
+LanternLane/output/iftar_cart/Episode_BN_1080p.mp4
+LanternLane/output/iftar_cart/Review_BN.mp4
+
+# Bulky regenerable audio stems & per-scene mirrors (regenerate in ~5s via voice_pipeline.py mix)
+LanternLane/output/iftar_cart/*.wav
+LanternLane/output/iftar_cart/audio/
+LanternLane/output/iftar_cart/voices/
+LanternLane/output/iftar_cart_0*/
+LanternLane/voices/iftar_cart/raw/
+LanternLane/voices/iftar_cart_0*/
+
+# Redundant bundle mirrors already tracked in canonical paths (episodes/, .agents/skills/, studio/)
+LanternLane/output/iftar_cart/scenes/
+LanternLane/output/iftar_cart/skills/
+LanternLane/output/iftar_cart/source_assets/
