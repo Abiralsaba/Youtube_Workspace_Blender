@@ -1,0 +1,45 @@
+{
+  "episode_id": "iftar_cart",
+  "title_bn": "ইফতারের বাক্সটা হাঁটছে কেন?",
+  "title_en": "Why Is the Iftar Box Walking?",
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "total_seconds": 333,
+  "total_frames": 7992,
+  "sequences": [
+    "iftar_cart_01",
+    "iftar_cart_02",
+    "iftar_cart_03",
+    "iftar_cart_04",
+    "iftar_cart_05",
+    "iftar_cart_06",
+    "iftar_cart_07",
+    "iftar_cart_08",
+    "iftar_cart_09"
+  ],
+  "offsets": {
+    "iftar_cart_01": 0.0,
+    "iftar_cart_02": 23.0,
+    "iftar_cart_03": 62.0,
+    "iftar_cart_04": 101.0,
+    "iftar_cart_05": 135.0,
+    "iftar_cart_06": 174.0,
+    "iftar_cart_07": 222.0,
+    "iftar_cart_08": 258.0,
+    "iftar_cart_09": 297.0
+  },
+  "durations": {
+    "iftar_cart_01": 23,
+    "iftar_cart_02": 39,
+    "iftar_cart_03": 39,
+    "iftar_cart_04": 34,
+    "iftar_cart_05": 39,
+    "iftar_cart_06": 48,
+    "iftar_cart_07": 36,
+    "iftar_cart_08": 39,
+    "iftar_cart_09": 36
+  }
+}
