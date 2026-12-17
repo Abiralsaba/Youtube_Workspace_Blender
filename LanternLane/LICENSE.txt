@@ -1,0 +1,4 @@
+Lantern Lane • Original project material
+You may use, edit, render, share and commercially publish the original scripts, character designs, geometry, scenes, music, effects and episode text supplied in this kit, including in monetized YouTube videos. No attribution is required by this kit. These permissions apply to the extent rights can be granted. No exclusive ownership, trademark clearance, platform approval or revenue is guaranteed.
+
+Blender, Python, FFmpeg and Antigravity are separate software products with their own terms. Their binaries are not included. Check rights and permissions for any assets, performances, music or material you add.
