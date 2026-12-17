@@ -1,0 +1,34 @@
+{
+  "series": "Lantern Lane • লণ্ঠন গলি",
+  "episode_id": "iftar_cart",
+  "characters": {
+    "Ryan": {
+      "scale": 1.0,
+      "palette": {"skin": "C88054", "tunic": "098A87", "trim": "6CD6BA", "trouser": "203748", "hair": "372131", "buttons": "FFBB43", "shoes": "204055"},
+      "identity_notes": "Teal panjabi with gold buttons, dark curls, expressive eyebrows, mitten hands.",
+      "blink_period_s": 3.7,
+      "voice": {"engine": "piper-bn-bd", "model": "rhasspy/piper-voices bn_BD-google-medium", "speaker_id": 11, "base_length_scale": 0.92}
+    },
+    "Noor": {
+      "scale": 1.0,
+      "palette": {"skin": "DF9669", "tunic": "783C9D", "trim": "DBABEF", "trouser": "443666", "hijab_veil": "704096", "hijab_lining": "D6A6F4", "flower_petals": "FFF1CF", "flower_center": "FFBB43", "shoes": "A94234"},
+      "identity_notes": "Violet hijab with flower brooch (clear of cheeks), observant gaze, gentle comic timing.",
+      "blink_period_s": 4.3,
+      "voice": {"engine": "indic-tiny-tts-bengali", "model": "sulabhkatiyar/indic-tiny-tts-bengali", "voice": "female", "base_speed": 1.00}
+    },
+    "Dadu": {
+      "scale": 1.22,
+      "palette": {"skin": "B86D45", "tunic": "FFE1A3", "trim": "BE7133", "trouser": "976342", "hair_beard": "E3DACC", "tupi": "FFF6E7", "tupi_weave": "DEAD65", "glasses": "493143", "shoes": "7E3927"},
+      "identity_notes": "Round glasses clear of eyes, white moustache clear of lips, woven tupi cap, cream panjabi.",
+      "blink_period_s": 5.1,
+      "voice": {"engine": "indic-tiny-tts-bengali", "model": "sulabhkatiyar/indic-tiny-tts-bengali", "voice": "male", "base_speed": 0.88}
+    },
+    "Milo": {
+      "scale": 1.0,
+      "palette": {"fur": "F18A2B", "stripes": "BC4C28", "muzzle_paws": "FFF6E7", "collar": "178577", "bell": "FFBB43"},
+      "identity_notes": "Orange kitten, cream muzzle, green collar and delayed brass bell, independent left/right ears, 3-segment tail, curved eyelids. Strictly kept away from open food.",
+      "blink_period_s": 4.8,
+      "voice": {"engine": "procedural-feline-foley", "sounds": ["milo_meow_tiny", "milo_chirp", "milo_trill", "milo_purr", "milo_yawn"]}
+    }
+  }
+}
