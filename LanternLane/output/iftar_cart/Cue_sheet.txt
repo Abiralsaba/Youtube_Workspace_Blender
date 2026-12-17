@@ -1,0 +1,316 @@
+ইফতারের বাক্সটা হাঁটছে কেন?  |  Why Is the Iftar Box Walking?
+Total runtime: 333s (76 spoken cues)
+
+=== SCENE 01: বাক্সের পা (0.00s, 23s) ===
+s01_001 -> 001.wav  [Noor]  global 3.40s–6.85s  (local 3.40s–6.85s, 3.37s, cached)
+  BN: রায়ান… তুই বাক্সটাকে হাঁটতে শিখিয়েছিস?
+  EN: Ryan... did you teach the box to walk?
+  DIR: curious, gently amused, noticing the creeping hamper
+s01_002 -> 002.wav  [Ryan]  global 7.20s–9.16s  (local 7.20s–9.16s, 1.88s, cached)
+  BN: হাঁটতে? আমি তো শুধু…
+  EN: Walk? I only...
+  DIR: embarrassed, flustered, cut off as cart rolls faster
+s01_003 -> 003.wav  [Ryan]  global 9.71s–14.44s  (local 9.71s–14.44s, 4.65s, cached)
+  BN: এই যে! বাক্স মশাই! একটু আস্তে! আমার জন্য দাঁড়াও!
+  EN: Hey! Mr. Box! Slow down a bit! Wait for me!
+  DIR: hurried, chasing, playful panic
+s01_004 -> 004.wav  [Noor]  global 15.59s–17.09s  (local 15.59s–17.09s, 1.43s, cached)
+  BN: তা হলে মিয়াও করল কে?
+  EN: Then who just meowed?
+  DIR: puzzled, glancing behind her
+=== SCENE 02: তিনটে চাঁদ (23.00s, 39s) ===
+s02_001 -> 005.wav  [Dadu]  global 24.60s–26.78s  (local 1.60s–3.78s, 2.10s, cached)
+  BN: দেখি তো, কার চাঁদ কেমন হলো।
+  EN: Let's see how everyone's crescent turned out.
+  DIR: warm, unhurried, lifting plate cover
+s02_002 -> 006.wav  [Noor]  global 27.23s–29.35s  (local 4.23s–6.35s, 2.04s, cached)
+  BN: এই দুটো তো একেবারে আকাশের চাঁদ!
+  EN: These two look just like the moon in the sky!
+  DIR: delighted, admiring
+s02_003 -> 007.wav  [Ryan]  global 29.70s–31.25s  (local 6.70s–8.25s, 1.47s, cached)
+  BN: আর এই মোটা চাঁদটা?
+  EN: And this plump crescent?
+  DIR: curious, tilting head sideways
+s02_004 -> 008.wav  [Dadu]  global 31.55s–34.92s  (local 8.55s–11.92s, 3.29s, cached)
+  BN: ওটা বানিয়েছে আমাদের বাড়ির সবচেয়ে বড় কারিগর।
+  EN: That one was made by the greatest artisan in our house.
+  DIR: warm teasing smile
+s02_005 -> 009.wav  [Ryan]  global 35.17s–35.54s  (local 12.17s–12.54s, 0.29s, cached)
+  BN: কে?
+  EN: Who?
+  DIR: eager, leaning close
+s02_006 -> 010.wav  [Dadu]  global 35.79s–39.20s  (local 12.79s–16.20s, 3.33s, cached)
+  BN: যে এখন আমার চশমার ভেতর দিয়ে নিজের পিঠা দেখছে।
+  EN: The one looking at his own pitha through my glasses right now.
+  DIR: smiling resonance, gentle chuckle
+s02_007 -> 011.wav  [Ryan]  global 39.85s–43.92s  (local 16.85s–20.92s, 3.99s, cached)
+  BN: আমারটা মোটা হয়নি, দাদু। ওর পেটে খেজুর একটু বেশি!
+  EN: Mine isn't plump, Dadu. Its tummy just has a bit more dates!
+  DIR: playfully defensive, proud
+s02_008 -> 012.wav  [Noor]  global 44.27s–47.90s  (local 21.27s–24.90s, 3.55s, cached)
+  BN: একটু? ও তো মনে হয় আরেকটা চাঁদ খেয়ে ফেলেছে!
+  EN: A bit? It looks like it ate another whole moon!
+  DIR: underplayed comic punchline
+s02_009 -> 013.wav  [Dadu]  global 49.10s–54.33s  (local 26.10s–31.33s, 5.15s, cached)
+  BN: এই দুটো সালমা খালা আর সামির জন্য। আর এই গোলগাল চাঁদটা রায়ানের।
+  EN: These two are for Salma Khala and Sami. And this chubby crescent is Ryan's.
+  DIR: warm, packing containers cleanly
+s02_010 -> 014.wav  [Ryan]  global 54.73s–59.35s  (local 31.73s–36.35s, 4.54s, cached)
+  BN: ইফতারের সময় আমি আগে ওর কোন দিকটা খাব, সেটাই ভাবছি!
+  EN: I'm already deciding which side I'll eat first at iftar!
+  DIR: happy daydreaming, excited
+=== SCENE 03: গোপন বুদ্ধি (62.00s, 39s) ===
+s03_001 -> 015.wav  [Dadu]  global 63.40s–70.39s  (local 1.40s–8.39s, 6.91s, cached)
+  BN: রায়ান, খালার ইফতারটা তোর কাছে আমানত। আমি হাত ধুয়ে আসি। তারপর একসঙ্গে দিয়ে আসব।
+  EN: Ryan, Khala's iftar is in your trust. Let me wash my hands, then we'll deliver it together.
+  DIR: warm, gentle responsibility
+s03_002 -> 016.wav  [Ryan]  global 70.74s–72.86s  (local 8.74s–10.86s, 2.04s, cached)
+  BN: আচ্ছা দাদু। আমি খেয়াল রাখছি।
+  EN: Okay, Dadu. I'll look after it.
+  DIR: earnest, nodding
+s03_003 -> 017.wav  [Noor]  global 73.25s–77.90s  (local 11.26s–15.90s, 4.56s, cached)
+  BN: আমি খালার জন্য একটা কার্ড লিখে আনি। তুই কিন্তু ফিতাটা খুলিস না।
+  EN: I'll go write a card for Khala. Don't you untie the ribbon.
+  DIR: clear, playful reminder
+s03_004 -> 018.wav  [Ryan]  global 78.35s–82.52s  (local 16.35s–20.52s, 4.09s, cached)
+  BN: ফিতা খুলব কেন? আমার মাথায় আরও দারুণ একটা বুদ্ধি এসেছে।
+  EN: Why would I untie the ribbon? I've got an even better idea.
+  DIR: mischievous spark, glancing toward Sami's window
+s03_005 -> 019.wav  [Ryan]  global 85.52s–89.53s  (local 23.52s–27.53s, 3.93s, cached)
+  BN: সামি জানালা দিয়ে দেখবে… চাঁদ নিজে নিজে ইফতার নিয়ে আসছে!
+  EN: Sami will look out the window... and see the moon bringing iftar all by itself!
+  DIR: proud, hands on hips
+s03_006 -> 020.wav  [Ryan]  global 90.28s–93.11s  (local 28.28s–31.11s, 2.75s, cached)
+  BN: মিলো, তুই কিচ্ছু দেখিসনি। ঠিক আছে?
+  EN: Milo, you didn't see anything. Okay?
+  DIR: conspiratorial, smiling
+s03_007 -> 021.wav  [Ryan]  global 94.06s–96.08s  (local 32.06s–34.08s, 1.94s, cached)
+  BN: এই তো! তোর পেটে কথা থাকে।
+  EN: That's it! You can keep a secret.
+  DIR: beaming, pleased
+=== SCENE 04: গোয়েন্দা নূর (101.00s, 34s) ===
+s04_001 -> 022.wav  [Noor]  global 103.80s–107.20s  (local 2.80s–6.21s, 3.33s, cached)
+  BN: দাঁড়া, দাঁড়া। মাটিতে এই দাগ দুটো দেখেছিস?
+  EN: Wait, wait. Do you see these two tracks on the ground?
+  DIR: curious detective, crouching to point
+s04_002 -> 023.wav  [Ryan]  global 107.56s–110.31s  (local 6.55s–9.31s, 2.68s, cached)
+  BN: হ্যাঁ। দুটো একেবারে সোজা দাগ।
+  EN: Yes. Two completely straight tracks.
+  DIR: looking down, puzzled
+s04_003 -> 024.wav  [Noor]  global 110.61s–112.92s  (local 9.61s–11.92s, 2.23s, cached)
+  BN: আর পাশে ছোট ছোট থাবার ছাপ।
+  EN: And tiny paw prints beside them.
+  DIR: calm observation
+s04_004 -> 025.wav  [Ryan]  global 113.67s–115.67s  (local 12.67s–14.67s, 1.92s, cached)
+  BN: মিলো, তুই কি ধাক্কা দিয়েছিস?
+  EN: Milo, did you push it?
+  DIR: suspicious, leaning toward Milo
+s04_005 -> 026.wav  [Noor]  global 117.22s–119.42s  (local 16.22s–18.42s, 2.12s, cached)
+  BN: মিলো তো আমার পায়ের ওপর বসে আছে!
+  EN: Milo is sitting right on my feet!
+  DIR: amused, arms folded
+s04_006 -> 027.wav  [Ryan]  global 119.82s–123.70s  (local 18.82s–22.70s, 3.80s, cached)
+  BN: ওহ্। সরি, মিলো। তোর নামে ভুল নালিশ করে ফেললাম।
+  EN: Oh. Sorry, Milo. I blamed you unfairly.
+  DIR: sheepish, apologetic
+s04_007 -> 028.wav  [Noor]  global 125.00s–128.92s  (local 24.00s–27.92s, 3.84s, cached)
+  BN: আচ্ছা, তোমরা কেউ বাক্সটার নিচে নীল কিছু দেখতে পাচ্ছ?
+  EN: Wait, can any of you see something blue underneath the box?
+  DIR: pause slightly before asking the audience warmly
+=== SCENE 05: বাক্সের চার পা (135.00s, 39s) ===
+s05_001 -> 029.wav  [Noor]  global 137.00s–139.06s  (local 2.00s–4.06s, 1.98s, cached)
+  BN: আরে! এ তো তোর লাল গাড়ি!
+  EN: Hey! That's your red cart!
+  DIR: surprised discovery lifting skirt
+s05_002 -> 030.wav  [Ryan]  global 139.41s–142.03s  (local 4.41s–7.03s, 2.54s, cached)
+  BN: হ্যাঁ। সামিকে একটু চমকে দিতে চেয়েছিলাম।
+  EN: Yes. I wanted to give Sami a little surprise.
+  DIR: embarrassed, soft laugh
+s05_003 -> 031.wav  [Noor]  global 142.43s–146.58s  (local 7.43s–11.58s, 4.07s, cached)
+  BN: সামি তো এখনও দেখেইনি। চমকটা আমরা দুজনেই খেয়ে ফেললাম!
+  EN: Sami hasn't even seen it yet. The two of us got all the surprise!
+  DIR: dry, underplayed comic timing
+s05_004 -> 032.wav  [Ryan]  global 147.03s–149.50s  (local 12.03s–14.50s, 2.39s, cached)
+  BN: কিন্তু আমি তো ঠেলিনি। চলল কী করে?
+  EN: But I didn't push it. How did it move?
+  DIR: genuinely puzzled
+s05_005 -> 033.wav  [Noor]  global 150.40s–153.76s  (local 15.40s–18.76s, 3.28s, cached)
+  BN: আমার কার্ডটা দেখ। বাতাস কোন দিকে ঠেলছে?
+  EN: Look at my card. Which way is the wind pushing?
+  DIR: guiding clue, holding card in breeze
+s05_006 -> 034.wav  [Ryan]  global 154.06s–154.92s  (local 19.06s–19.92s, 0.78s, cached)
+  BN: গেটের দিকে।
+  EN: Toward the gate.
+  DIR: realizing
+s05_007 -> 035.wav  [Noor]  global 155.17s–157.60s  (local 20.17s–22.60s, 2.35s, cached)
+  BN: আর তোর ওই বিশাল কাগজের চাঁদটা?
+  EN: And that giant paper moon of yours?
+  DIR: gentle prompt
+s05_008 -> 036.wav  [Ryan]  global 157.95s–160.82s  (local 22.95s–25.82s, 2.79s, cached)
+  BN: ওরে বাবা! ওটা তো নৌকার পাল হয়ে গেছে!
+  EN: Oh my! It turned into a boat sail!
+  DIR: amazed delight
+s05_009 -> 037.wav  [Ryan]  global 161.97s–164.98s  (local 26.97s–29.98s, 2.93s, cached)
+  BN: আর চাকাটা আটকানোর কাঠিটা… ওই যে পড়ে আছে!
+  EN: And the chock for the wheel... it's lying right over there!
+  DIR: spotting wedge, pointing
+s05_010 -> 038.wav  [Noor]  global 165.33s–167.16s  (local 30.33s–32.16s, 1.75s, cached)
+  BN: তার মানে বাক্সটার পা কয়টা?
+  EN: So how many legs does the box have?
+  DIR: smiling comic setup
+s05_011 -> 039.wav  [Ryan]  global 167.46s–170.54s  (local 32.46s–35.54s, 3.00s, cached)
+  BN: চারটা। আর চারটার একটাও কথা শোনে না!
+  EN: Four. And not one of the four listens!
+  DIR: laughing at himself
+=== SCENE 06: সত্যি কথাটা (174.00s, 48s) ===
+s06_001 -> 040.wav  [Dadu]  global 176.40s–179.76s  (local 2.40s–5.76s, 3.28s, cached)
+  BN: কিরে, চাঁদের রাজা? মুখটা এমন মেঘলা কেন?
+  EN: Hey there, Moon King? Why is your face so cloudy?
+  DIR: gentle warmth shifting to kind concern
+s06_002 -> 041.wav  [Ryan]  global 180.46s–181.99s  (local 6.46s–7.99s, 1.45s, cached)
+  BN: দাদু… একটা কথা বলব?
+  EN: Dadu... can I tell you something?
+  DIR: quiet, slow, hesitant
+s06_003 -> 042.wav  [Dadu]  global 182.34s–182.74s  (local 8.34s–8.74s, 0.32s, cached)
+  BN: বল।
+  EN: Go ahead.
+  DIR: gentle, listening
+s06_004 -> 043.wav  [Ryan]  global 183.09s–187.84s  (local 9.09s–13.84s, 4.67s, cached)
+  BN: তুমি ইফতারটা আমার কাছে রেখেছিলে। আমি তোমাকে না বলেই গাড়িতে তুলে দিয়েছি।
+  EN: You left the iftar in my care. I put it on my cart without telling you.
+  DIR: slow, honest admission, removing paper crown
+s06_005 -> 044.wav  [Ryan]  global 188.39s–193.81s  (local 14.39s–19.81s, 5.35s, cached)
+  BN: চাকাও আটকাইনি। বাক্সটা গড়িয়ে গিয়েছিল। দোষটা মিলোরও না। আমার।
+  EN: I didn't chock the wheel either. The box rolled away. It wasn't Milo's fault. It was mine.
+  DIR: brave, sincere, clear
+s06_006 -> 045.wav  [Dadu]  global 194.46s–197.52s  (local 20.46s–23.52s, 2.98s, cached)
+  BN: আচ্ছা। এখন আমাদের প্রথম কাজটা কী?
+  EN: All right. Now what is our first task?
+  DIR: calm, steady
+s06_007 -> 046.wav  [Ryan]  global 197.87s–199.53s  (local 23.87s–25.53s, 1.58s, cached)
+  BN: ভেতরে সব ঠিক আছে কি না দেখা।
+  EN: Checking if everything inside is okay.
+  DIR: responsible
+s06_008 -> 047.wav  [Dadu]  global 200.93s–203.37s  (local 26.93s–29.37s, 2.37s, synthesized)
+  BN: আলহামদুলিল্লাহ, সব ঠিক আছে।
+  EN: Alhamdulillah, everything is fine.
+  DIR: warm relief, serene, no comic SFX
+s06_009 -> 048.wav  [Ryan]  global 203.87s–204.99s  (local 29.87s–30.99s, 1.04s, cached)
+  BN: তুমি রাগ করোনি?
+  EN: You're not angry?
+  DIR: soft, hopeful
+s06_010 -> 049.wav  [Dadu]  global 205.39s–213.17s  (local 31.39s–39.17s, 7.70s, cached)
+  BN: একটু চিন্তা হয়েছিল। তবে তুই নিজেই সত্যি কথাটা বলেছিস। এবার বল তো, আমানতটা কীভাবে পৌঁছে দিবি?
+  EN: I was a little worried. But you told the truth yourself. Now tell me, how will you deliver this trust?
+  DIR: warm, unhurried, proud
+s06_011 -> 050.wav  [Ryan]  global 213.57s–216.34s  (local 39.57s–42.34s, 2.69s, cached)
+  BN: তোমার সঙ্গে হেঁটে। আর গাড়িটা যাবে খালি!
+  EN: Walking with you. And the cart stays empty!
+  DIR: relieved, bright
+s06_012 -> 051.wav  [Noor]  global 217.19s–219.30s  (local 43.19s–45.30s, 2.03s, cached)
+  BN: শুনলে? গাড়িও রাজি।
+  EN: Hear that? Even the cart agrees.
+  DIR: gentle smile, light humor
+=== SCENE 07: সবচেয়ে মোটা চাঁদ (222.00s, 36s) ===
+s07_001 -> 052.wav  [Ryan]  global 224.20s–227.55s  (local 2.20s–5.55s, 3.27s, cached)
+  BN: নূর, সামি গতকাল কী বলেছিল মনে আছে?
+  EN: Noor, remember what Sami said yesterday?
+  DIR: thoughtful
+s07_002 -> 053.wav  [Noor]  global 227.80s–228.20s  (local 5.80s–6.20s, 0.32s, cached)
+  BN: কী?
+  EN: What?
+  DIR: curious
+s07_003 -> 054.wav  [Ryan]  global 228.45s–232.12s  (local 6.45s–10.12s, 3.59s, cached)
+  BN: ও বলেছিল, খেজুরের পুরটা যদি আরেকটু বেশি হতো!
+  EN: He said, 'If only there were a little more date filling!'
+  DIR: fond recollection
+s07_004 -> 055.wav  [Ryan]  global 233.97s–237.00s  (local 11.97s–15.00s, 2.95s, cached)
+  BN: দাদু, আমার চাঁদটাও কি ওদের দিতে পারি?
+  EN: Dadu, can we give them my crescent too?
+  DIR: quiet, free generosity
+s07_005 -> 056.wav  [Dadu]  global 237.45s–240.83s  (local 15.45s–18.83s, 3.30s, cached)
+  BN: পারিস তো। তবে ওটাই যে তোর সবচেয়ে পছন্দের।
+  EN: You may. Though that's your favorite one.
+  DIR: gentle, smiling softly
+s07_006 -> 057.wav  [Ryan]  global 241.18s–245.75s  (local 19.18s–23.75s, 4.49s, cached)
+  BN: সেজন্যই তো! সামি কাটলে ভেতর থেকে এত খেজুর বের হবে যে ওর চোখ দুটো…
+  EN: That's exactly why! When Sami cuts it open, so many dates will come out that his eyes will go...
+  DIR: excited, puffing cheeks and widening eyes
+s07_007 -> 058.wav  [Noor]  global 246.60s–247.66s  (local 24.60s–25.66s, 0.98s, cached)
+  BN: ঠিক মিলোর মতো?
+  EN: Just like Milo's?
+  DIR: amused, looking at Milo
+s07_008 -> 059.wav  [Ryan]  global 247.91s–250.00s  (local 25.91s–28.00s, 2.01s, cached)
+  BN: হ্যাঁ! একদম এই রকম!
+  EN: Yes! Just like that!
+  DIR: happy grin
+s07_009 -> 060.wav  [Ryan]  global 251.35s–255.21s  (local 29.35s–33.21s, 3.78s, cached)
+  BN: কার্ডে লিখে দে, সাবধানে খুলবে। চাঁদের পেট ভর্তি!
+  EN: Write on the card: 'Open carefully. The moon's tummy is full!'
+  DIR: joyful, playful
+=== SCENE 08: দুই বাড়ির চমক (258.00s, 39s) ===
+s08_001 -> 061.wav  [Ryan]  global 262.60s–266.12s  (local 4.60s–8.12s, 3.44s, cached)
+  BN: দাদু, দরজাটাও কি আমার মতো নকল করতে শিখেছে?
+  EN: Dadu, did the door learn to copy me too?
+  DIR: amused, astonished
+s08_002 -> 062.wav  [Dadu]  global 267.52s–271.89s  (local 9.52s–13.89s, 4.29s, cached)
+  BN: আসসালামু আলাইকুম, সালমা। এই নাও, তোমাদের ইফতার।
+  EN: Assalamu Alaikum, Salma. Here is your iftar.
+  DIR: warm, respectful greeting over gate, no comic SFX
+s08_003 -> 063.wav  [Noor]  global 273.04s–275.80s  (local 15.04s–17.80s, 2.68s, cached)
+  BN: দাদু, খালা আমাদের জন্যও কিছু বানিয়েছেন?
+  EN: Dadu, did Khala make something for us too?
+  DIR: delighted curiosity
+s08_004 -> 064.wav  [Dadu]  global 276.15s–281.98s  (local 18.15s–23.98s, 5.75s, cached)
+  BN: হ্যাঁ রে। আমরা আসার আগেই সামি নাকি এই বাটিটা নিয়ে দরজার কাছে দাঁড়িয়ে ছিল।
+  EN: Yes, dear. Sami was waiting by the door with this bowl even before we arrived.
+  DIR: warm, gentle delight
+s08_005 -> 065.wav  [Ryan]  global 282.33s–284.36s  (local 24.33s–26.36s, 1.95s, cached)
+  BN: তা হলে টোকাগুলো সামি দিচ্ছিল!
+  EN: Then Sami was the one knocking back!
+  DIR: delighted aha moment
+s08_006 -> 066.wav  [Noor]  global 285.31s–286.55s  (local 27.31s–28.55s, 1.16s, cached)
+  BN: দুটো তারার পিঠা!
+  EN: Two star pithas!
+  DIR: delighted
+s08_007 -> 067.wav  [Ryan]  global 286.85s–289.99s  (local 28.85s–31.98s, 3.06s, cached)
+  BN: আমরা পাঠালাম চাঁদ, আর ওরা পাঠাল তারা!
+  EN: We sent the moon, and they sent the stars!
+  DIR: warm wonder
+s08_008 -> 068.wav  [Dadu]  global 290.33s–293.81s  (local 32.34s–35.81s, 3.39s, cached)
+  BN: আজ তো দুই বাড়ি মিলে পুরো আকাশটাই বানিয়ে ফেললি।
+  EN: Together, our two homes made the whole sky today.
+  DIR: warm, affectionate
+=== SCENE 09: শেষ কিঁচ (297.00s, 36s) ===
+s09_001 -> 069.wav  [Dadu]  global 299.00s–301.97s  (local 2.00s–4.97s, 2.89s, cached)
+  BN: ইফতারের সময় হয়েছে। বিসমিল্লাহ।
+  EN: It is time for iftar. Bismillah.
+  DIR: quiet, serene, respectful, no comic SFX
+s09_002 -> 070.wav  [Ryan]  global 304.37s–306.50s  (local 7.37s–9.50s, 2.05s, cached)
+  BN: নূর, তোর তারাটায় কয়টা কোণা?
+  EN: Noor, how many points does your star have?
+  DIR: playful setup
+s09_003 -> 071.wav  [Noor]  global 306.80s–308.62s  (local 9.80s–11.62s, 1.75s, cached)
+  BN: পাঁচটা। তোরটায়?
+  EN: Five. And yours?
+  DIR: casual
+s09_004 -> 072.wav  [Ryan]  global 308.87s–311.31s  (local 11.87s–14.31s, 2.35s, cached)
+  BN: এই তো পাঁচটা ছিল। এখন চারটা!
+  EN: It had five just now. Now it has four!
+  DIR: grinning with bite mark
+s09_005 -> 073.wav  [Noor]  global 312.56s–314.04s  (local 15.56s–17.04s, 1.40s, cached)
+  BN: রায়ান! আবার?
+  EN: Ryan! Again?
+  DIR: playful disbelief
+s09_006 -> 074.wav  [Ryan]  global 314.29s–316.17s  (local 17.29s–19.17s, 1.80s, cached)
+  BN: কিন্তু বাক্স তো খালার বাড়ি!
+  EN: But the box is at Khala's house!
+  DIR: puzzled
+s09_007 -> 075.wav  [Ryan]  global 318.47s–320.60s  (local 21.47s–23.60s, 2.05s, synthesized)
+  BN: রাজামশাই, গাড়ি কি ছাড়ব?
+  EN: Your Majesty, shall we start the cart?
+  DIR: fond laugh
+s09_008 -> 076.wav  [Noor]  global 321.80s–324.61s  (local 24.80s–27.61s, 2.73s, cached)
+  BN: আজ আর না। ড্রাইভার ঘুমিয়ে পড়েছে!
+  EN: Not today. The driver has fallen asleep!
+  DIR: warm chuckle
