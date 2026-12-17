@@ -1,0 +1,279 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lantern Lane • Voice booth</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f8f4e9;color:#163d38;font:16px/1.5 system-ui;max-width:1180px;padding:22px 4%}
+header,.line,nav,.toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding:8px 0 20px;border-bottom:1px solid #c9cfbd}
+strong{font:700 28px Georgia}header b{color:#bf5029}
+main{display:grid;grid-template-columns:38% 1fr;gap:28px;margin-top:24px}
+video{border-radius:17px;width:100%;background:#113633;display:block}
+aside{min-width:0}article{background:#fffdfa;border-radius:20px;padding:24px;box-shadow:0 5px 25px #1a412507}
+button,label,a{background:#135f57;border:0;border-radius:30px;color:white;font:600 13.5px system-ui;padding:10px 17px;cursor:pointer;text-decoration:none;display:inline-block}
+label,#play,#next,#prev,#audition,.soft{background:#e4ecdf;color:#164b43}
+button:disabled{opacity:.46;cursor:default}button:hover:not(:disabled),label:hover,a:hover{filter:brightness(.94)}
+#rec{background:#be482d}p,small{color:#536e63;font-size:14px}
+#line{font-size:26px;line-height:1.65;margin:16px 0 4px}#trans{margin:4px 0 8px;font-size:16px}
+#dir{margin:0 0 18px;font-size:13.5px;color:#7a5b3e;font-style:italic}
+#list{max-height:380px;overflow:auto;margin-top:12px;border:1px solid #e7e3d4;border-radius:12px;padding:6px;background:#fffdfa}
+#list button{display:block;width:100%;border-radius:8px;background:none;text-align:left;color:#274a41;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;padding:8px 10px;font-weight:500}
+#list .on{background:#f8dfa6;font-weight:700}
+progress{width:100%;height:10px;accent-color:#b6442d;margin:10px 0 14px}
+audio{width:100%;margin-top:8px}#status{min-height:24px}
+code{font-size:13px;overflow-wrap:anywhere;background:#f2eee2;padding:2px 6px;border-radius:5px}
+.badge{display:inline-block;background:#f1e6c9;color:#6b4714;padding:3px 10px;border-radius:14px;font-size:12px;font-weight:700}
+#batchBox{margin-top:16px;padding:12px 14px;border-radius:12px;background:#f3f6ef;font-size:13px}
+footer{margin-top:25px;border-top:1px solid #c9cfbd;padding-top:12px}[hidden]{display:none!important}
+@media(max-width:760px){main{grid-template-columns:1fr}article{order:-1}body{padding:14px}#line{font-size:22px}}
+</style>
+<header>
+  <strong><b>✦</b> Lantern Lane • Voice Booth</strong>
+  <div class="toolbar">
+    <button id="loadIftar" class="soft" type="button">Load Episode 01 (iftar_cart)</button>
+    <label>Open JSON / Manifest<input id="load" type="file" accept=".json" hidden></label>
+    <label>Import Takes Folder<input id="importDir" type="file" webkitdirectory directory multiple hidden></label>
+  </div>
+</header>
+<main>
+  <aside>
+    <video id="film" src="previews/Pilot.mp4" controls playsinline preload="metadata" poster="previews/Cast.png"></video>
+    <p id="caption">Pilot reference • muted during takes</p>
+    <div id="list"></div>
+  </aside>
+  <article>
+    <div class="line">
+      <div><b id="who"></b> <span id="cueid" class="badge"></span></div>
+      <small id="time"></small>
+    </div>
+    <h1 id="line" lang="bn"></h1>
+    <p id="trans"></p>
+    <p id="dir"></p>
+    <div class="line">
+      <div class="toolbar">
+        <button id="rec">● Record take</button>
+        <button id="audition" type="button">▶ Audition current WAV</button>
+        <button id="play" type="button">Watch cue</button>
+      </div>
+    </div>
+    <progress id="progress" max="1" value="0"></progress>
+    <p id="status" role="status">Your microphone stays on this device. Load Episode 01 (iftar_cart) or record over any line.</p>
+    <div id="existingWrap" hidden><small>Current take on disk:</small><audio id="existingAudio" controls></audio></div>
+    <div id="take" hidden><small>New recorded take (24 kHz mono 16-bit PCM WAV):</small><audio id="audio" controls></audio><div style="margin-top:8px"><a id="save">Save WAV</a></div></div>
+    <p>Target file: <code id="folder"></code> &nbsp;·&nbsp; Stable ID: <code id="stableMap"></code></p>
+    <div id="batchBox" hidden></div>
+    <nav><button id="prev">← Previous</button><b id="num"></b><button id="next">Next →</button></nav>
+  </article>
+</main>
+<footer>
+  <small>Run <code>python3 -m http.server 8765 --bind 127.0.0.1</code> inside <code>LanternLane</code> and open <code>http://127.0.0.1:8765/record.html</code> for mic &amp; audition access. Batch CLI import: <code>.venv/bin/python .agents/skills/lantern-bangla-voice/scripts/voice_pipeline.py import --dir /path/to/takes</code> (originals stay untouched).</small>
+</footer>
+<script>
+const $=id=>document.getElementById(id)
+// Default embedded pilot data so record.html stays 100% standalone for wallet
+let ep={
+  id:"wallet", title:"লাল মানিব্যাগ আর রায়ানের ঘুড়ি", seconds:48,
+  lines:[
+    [0.5,2.58,"Noor","রায়ান, মিলো কী খুঁজে পেল দেখো!","Ryan, look what Milo found!"],
+    [3.15,6.18,"Ryan","আরে! একটা লাল মানিব্যাগ। ভেতরে তো টাকাও আছে!","A red wallet! There's money inside!"],
+    [6.72,9.7,"Ryan","এত টাকা দিয়ে তো সেই ঘুড়িটা কেনা যায়!","That's enough to buy that kite!"],
+    [10.2,13.6,"Noor","আর যাঁর টাকা, তিনি এখন কী খুঁজছেন বলো তো?","What do you think its owner is looking for right now?"],
+    [14.15,16.75,"Ryan","দেখো, পেছনে দুটো সবুজ পাতা সেলাই করা।","Look, two green leaves stitched on the back."],
+    [17.25,20.67,"Dadu","দাদুভাই, এদিকে একটা মানিব্যাগ দেখেছ?","Have you seen a wallet around here?"],
+    [21.3,24.71,"Ryan","দাদু, তোমার মানিব্যাগটা দেখতে কেমন?","Dadu, what does your wallet look like?"],
+    [25.24,28.76,"Dadu","লাল রঙের। তোমার দাদি পেছনে দুটো পাতা সেলাই করে দিয়েছিল।","It's red. Your grandma stitched two leaves on the back."],
+    [29.18,31.69,"Ryan","তাহলে এটা তোমারই। এই নাও, দাদু!","Then it's yours. Here you go, Dadu!"],
+    [32.13,35.73,"Dadu","আলহামদুলিল্লাহ! তোমার দাদির শেষ উপহার এটা।","Alhamdulillah! It was your grandma's last gift to me."],
+    [36.15,39.77,"Noor","রায়ান, তোমার ছেঁড়া ঘুড়িটায় আমিও একটু সেলাই করেছি।","Ryan, I did a little stitching on your torn kite too."],
+    [40.26,43.59,"Ryan","আরে! আমার পুরোনো ঘুড়ি! এটা আবার উড়বে?","My old kite! Will it fly again?"],
+    [44.14,47.47,"Noor","ওই দেখো! মিলোও ওড়ার চেষ্টা করছে!","Look! Milo's trying to fly too!"]
+  ]
+}
+let cues=[], i=0, rec=null, stream, ctx, timer, url, busy=false
+
+function normalizeEpisode(data){
+  // Supports both legacy episode JSON ({id, lines:[[a,b,n,bn,en],...]})
+  // and Episode 01 voice_manifest.json ({episode_id, cues:[{id,index,speaker,bn,en,start_global,end_global,direction,working_file}]})
+  if(Array.isArray(data.cues) && data.cues.length){
+    ep={id:data.episode_id||'iftar_cart', title:data.title_bn||data.episode_id, seconds:data.total_seconds||330}
+    cues=data.cues.map((c,idx)=>({
+      id:c.id||('c'+String(idx+1).padStart(3,'0')),
+      index:c.index||(idx+1),
+      scene:c.scene||1,
+      start:Number.isFinite(c.start_global)?c.start_global:0,
+      end:Number.isFinite(c.end_global)?c.end_global:(Number.isFinite(c.duration_s)?c.duration_s:3.0),
+      speaker:c.speaker,
+      bn:c.bn,
+      en:c.en||'',
+      direction:c.direction||'',
+      working_file:c.working_file||('voices/'+ep.id+'/'+String(idx+1).padStart(3,'0')+'.wav')
+    }))
+    return true
+  }
+  if(Array.isArray(data.lines) && data.lines.length){
+    ep={id:data.id||'episode', title:data.title||data.id, seconds:data.seconds||60}
+    cues=data.lines.map((l,idx)=>({
+      id:ep.id+'_'+String(idx+1).padStart(3,'0'),
+      index:idx+1, scene:1, start:l[0], end:l[1], speaker:l[2], bn:l[3], en:l[4], direction:'',
+      working_file:'voices/'+ep.id+'/'+String(idx+1).padStart(3,'0')+'.wav'
+    }))
+    return true
+  }
+  return false
+}
+
+function refresh(){
+  const c=cues[i]
+  $('who').textContent=c.speaker
+  $('cueid').textContent=c.id + (c.scene ? (' · Sc '+c.scene) : '')
+  $('line').textContent=c.bn
+  $('trans').textContent=c.en
+  $('dir').textContent=c.direction ? ('Direction: '+c.direction) : ''
+  const dur=Math.max(0.5, c.end-c.start)
+  $('time').textContent=c.start.toFixed(2)+'s – '+c.end.toFixed(2)+'s  ·  '+dur.toFixed(2)+'s'
+  $('folder').textContent=c.working_file
+  $('stableMap').textContent=c.id+' → '+String(c.index).padStart(3,'0')+'.wav'
+  $('num').textContent=(i+1)+' / '+cues.length
+  $('prev').disabled=!i; $('next').disabled=i===cues.length-1
+  $('take').hidden=true; $('progress').value=0; $('audio').pause()
+  $('existingWrap').hidden=true; $('existingAudio').pause()
+  if(url){URL.revokeObjectURL(url);url=null}
+  $('film').pause()
+  if(ep.id==='iftar_cart'){
+    $('film').src='output/iftar_cart/Review_BN.mp4'
+    $('film').hidden=$('play').hidden=$('caption').hidden=false
+    $('caption').textContent='Episode 01 preview (Review_BN.mp4) • muted during takes'
+  }else if(ep.id==='wallet'){
+    $('film').src='previews/Pilot.mp4'
+    $('film').hidden=$('play').hidden=$('caption').hidden=false
+    $('caption').textContent='Pilot reference • muted during takes'
+  }else{
+    $('film').hidden=$('play').hidden=$('caption').hidden=true
+  }
+  $('list').replaceChildren()
+  cues.forEach((x,j)=>{
+    let q=document.createElement('button')
+    q.textContent=String(x.index).padStart(3,'0')+' ['+x.id+'] '+x.speaker+' · '+x.bn
+    q.className=j===i?'on':''
+    q.onclick=()=>go(j)
+    $('list').append(q)
+  })
+}
+
+function go(j){if(!busy){i=j;refresh();$('status').textContent='Ready for cue '+cues[i].id+'.'}}
+$('prev').onclick=()=>go(i-1); $('next').onclick=()=>go(i+1)
+
+$('loadIftar').onclick=async()=>{
+  if(busy)return
+  for(const path of ['voices/iftar_cart/voice_manifest.json','output/iftar_cart/voice_manifest.json','episodes/iftar_cart_script.json']){
+    try{
+      const r=await fetch(path); if(!r.ok)continue
+      const data=await r.json()
+      if(normalizeEpisode(data)){go(0);$('status').textContent='Loaded Episode 01 ('+cues.length+' cues) from '+path;return}
+    }catch{}
+  }
+  $('status').textContent='Could not fetch automatically (file:// mode). Click "Open JSON / Manifest" and choose voices/iftar_cart/voice_manifest.json.'
+}
+
+$('load').onchange=async ev=>{
+  if(busy)return
+  try{
+    const data=JSON.parse(await ev.target.files[0].text())
+    if(!normalizeEpisode(data))throw Error()
+    go(0); $('status').textContent='Loaded '+ep.id+' ('+cues.length+' cues).'
+  }catch{$('status').textContent='Select a valid episode JSON or voice_manifest.json.'}
+}
+
+$('audition').onclick=()=>{
+  const c=cues[i]
+  $('existingAudio').src=c.working_file+'?t='+Date.now()
+  $('existingWrap').hidden=false
+  $('existingAudio').play().then(()=>{$('status').textContent='Playing '+c.working_file}).catch(()=>{$('status').textContent='No WAV found yet at '+c.working_file+' (or serve via local HTTP server).'})
+}
+
+const film=$('film')
+let watching=false
+$('play').onclick=()=>{if(busy)return;watching=true;film.currentTime=cues[i].start;film.play().catch(()=>{$('status').textContent='Preview video unavailable in this mode.'})}
+film.ontimeupdate=()=>{if(watching&&film.currentTime>=cues[i].end){watching=false;film.pause()}}
+
+function encodePcm24k(audioBuffer, maxDuration){
+  const dur=Math.min(audioBuffer.duration, maxDuration)
+  const count=Math.max(1, Math.floor(24000*dur))
+  const offline=new OfflineAudioContext(1, count, 24000)
+  const src=offline.createBufferSource(); src.buffer=audioBuffer; src.connect(offline.destination); src.start()
+  return offline.startRendering().then(rendered=>{
+    const data=rendered.getChannelData(0)
+    const out=new ArrayBuffer(44+count*2), v=new DataView(out)
+    const str=(at,s)=>[...s].forEach((ch,j)=>v.setUint8(at+j,ch.charCodeAt()))
+    str(0,'RIFF'); str(8,'WAVEfmt '); str(36,'data')
+    ;[[4,36+count*2],[16,16],[24,24000],[28,48000],[40,count*2]].forEach(([at,n])=>v.setUint32(at,n,true))
+    ;[[20,1],[22,1],[32,2],[34,16]].forEach(([at,n])=>v.setUint16(at,n,true))
+    let peak=0
+    data.forEach((x,j)=>{peak=Math.max(peak,Math.abs(x));v.setInt16(44+j*2,Math.min(1,Math.max(-1,x))*32767,true)})
+    return {blob:new Blob([out],{type:'audio/wav'}), peak, dur:count/24000}
+  })
+}
+
+$('importDir').onchange=async ev=>{
+  const files=[...ev.target.files]
+  if(!files.length)return
+  ctx=ctx||new AudioContext()
+  const matched=[]
+  for(const f of files){
+    const stem=f.name.replace(/\.[^.]+$/,'')
+    const cue=cues.find(c=>c.id===stem || String(c.index).padStart(3,'0')===stem)
+    if(cue) matched.push({file:f, cue})
+  }
+  const box=$('batchBox'); box.hidden=false
+  if(!matched.length){
+    box.textContent='No files matched cue IDs (e.g. s01_001.wav) or numbers (001.wav). Original files untouched.'
+    return
+  }
+  box.innerHTML='<b>Matched '+matched.length+' takes (originals untouched). Click to download 24 kHz mono PCM WAV:</b><br>'
+  for(const {file, cue} of matched){
+    try{
+      const ab=await file.arrayBuffer(), buf=await ctx.decodeAudioData(ab)
+      const res=await encodePcm24k(buf, buf.duration)
+      const a=document.createElement('a')
+      a.href=URL.createObjectURL(res.blob)
+      a.download=String(cue.index).padStart(3,'0')+'.wav'
+      a.textContent=cue.id+' → '+a.download+' ('+res.dur.toFixed(2)+'s)'
+      a.style.margin='4px 6px 4px 0'
+      box.append(a)
+    }catch{}
+  }
+}
+
+function stop(){clearInterval(timer);if(rec&&rec.state==='recording')rec.stop()}
+function release(){stream?.getTracks().forEach(t=>t.stop());busy=false;rec=null;$('rec').textContent='● Record take';$('play').disabled=false;$('load').disabled=false}
+
+$('rec').onclick=async()=>{
+  if(busy){stop();return}
+  busy=true; film.pause(); $('audio').pause(); $('existingAudio').pause(); $('play').disabled=true; $('load').disabled=true
+  try{
+    ctx=ctx||new AudioContext(); await ctx.resume()
+    stream=await navigator.mediaDevices.getUserMedia({audio:true})
+    rec=new MediaRecorder(stream)
+    const parts=[], c=cues[i], maxDur=Math.max(2.0, (c.end-c.start)+2.5)
+    rec.ondataavailable=e=>parts.push(e.data)
+    rec.onstop=async()=>{
+      stream.getTracks().forEach(t=>t.stop())
+      try{
+        const ab=await new Blob(parts).arrayBuffer(), buf=await ctx.decodeAudioData(ab)
+        const res=await encodePcm24k(buf, maxDur)
+        if(url)URL.revokeObjectURL(url)
+        url=URL.createObjectURL(res.blob)
+        $('audio').src=url; $('save').href=url
+        $('save').download=String(c.index).padStart(3,'0')+'.wav'
+        $('save').textContent='Save '+$('save').download+' ('+res.dur.toFixed(2)+'s)'
+        $('take').hidden=false
+        $('status').textContent=res.peak<.005?'Very quiet take. Check mic.':'Take ready! Save into voices/'+ep.id+'/ then re-run voice_pipeline.py mix.'
+      }catch(e){$('status').textContent='Could not decode take.'}finally{release()}
+    }
+    rec.start(); let start=performance.now()
+    $('rec').textContent='■ Stop'; $('status').textContent='Recording '+c.id+'… click Stop when done.'
+    timer=setInterval(()=>{let n=(performance.now()-start)/(maxDur*1000);$('progress').value=Math.min(1,n);if(n>=1)stop()},25)
+  }catch(e){release();$('status').textContent='Microphone unavailable. Launch local HTTP server or import recorded WAVs.'}
+}
+
+normalizeEpisode(ep)
+refresh()
+</script></html>
