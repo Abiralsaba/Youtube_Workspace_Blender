@@ -1,0 +1,9 @@
+{
+ "id":"hello","title":"আজকের গল্প","seconds":9,
+ "cast":{"Ryan":[-0.83,0,15],"Noor":[0.8,0,-15],"Milo":[-1.8,-1,90]},
+ "moves":{"Milo":[[0,-1.8,-1,90],[3.5,0,-1,90],[4,0,-1,0]]},
+ "shots":[[0,"A friend arrives",[0,-9.7,2],[0,0,1.24],56,0.06],[4,"Now listen",[1,-4.3,1.96],[0.8,0,1.8],58,0.06]],
+ "lines":[[0.34,3.45,"Ryan","মিলো, গল্প শুনতে এসেছ?","Milo, did you come for a story?"],[4.2,8.4,"Noor","বাহ্, আজ তো সবার আগে মিলো হাজির!","Milo beat everyone here today!"]],
+ "actions":[[0,3.4,"Ryan","ask"],[4,8.4,"Noor","nod"],[3,6,"Milo","sniff"]],
+ "props":{},"sounds":[[3.6,"meow"]]
+}
